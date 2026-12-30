@@ -1,0 +1,1 @@
+{"required":true,"package":"emberfx.mixin","compatibilityLevel":"JAVA_21","client":["SkyMixin","DanceMixin","HandMixin","FireMixin","HurtCamMixin"],"injectors":{"defaultRequire":1}}
